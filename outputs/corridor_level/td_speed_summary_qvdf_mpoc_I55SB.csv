@@ -1,0 +1,5 @@
+unit,measure,n,obs_mean,MAE_qvdf,bias_qvdf,MAE_mpoc,bias_mpoc
+I55SB,duration_14_20_h,123,4.9106,0.2517,-0.1113,1.0894,1.0894
+I55SB,v_t2_mph,123,15.333,3.9057,-3.6149,19.2642,19.2642
+I55SB,td_speed_mph,738,25.98,5.3516,0.5487,16.7538,11.7987
+I55SB,mean_speed_mph,123,21.5737,2.9276,-1.3355,16.0626,16.0626

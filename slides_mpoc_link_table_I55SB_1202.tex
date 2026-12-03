@@ -1,0 +1,136 @@
+\documentclass[aspectratio=169,10pt,xcolor=table]{beamer}
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\usepackage{booktabs,makecell,graphicx,adjustbox,colortbl}
+\definecolor{hl}{HTML}{F3F2EF}\definecolor{rt}{HTML}{DCEBFA}\definecolor{ok}{HTML}{1B7A4E}\definecolor{bad}{HTML}{B3261E}
+\renewcommand\cellset{\renewcommand\arraystretch{0.85}}
+\setlength{\tabcolsep}{4pt}
+\setbeamerfont{itemize/enumerate body}{size=\scriptsize}
+\setbeamerfont{frametitle}{size=\normalsize}
+\addtobeamertemplate{itemize/enumerate body begin}{}{\setlength{\itemsep}{1pt}}
+\begin{document}
+
+\begin{frame}{MPO C link table: I-10 and I-405 (earlier work)}
+\vspace{-6pt}
+\begin{center}\adjustbox{max width=\textwidth, max height=0.60\textheight}{%
+\begin{tabular}{lccccccc}
+\toprule
+ & \makecell{I-10 WB det 78\\reference\\avg.\ Tuesday} & \makecell{I-10 det 78\\A: counted} & \makecell{I-10 det 78\\B: S3} & \makecell{I-405 N 717760\\A: counted} & \makecell{I-405 N 717760\\B: S3} & \makecell{I-405 S 718287\\A: counted} & \makecell{I-405 S 718287\\B: S3} \\
+\midrule
+Lanes & 4 & 4 & 4 & 4 & 4 & 4 & 4 \\
+Cap used for $V$, $D$ (veh/h/lane) & 1,574 & 1,587 & 1,488 & 2,067 & 2,067 & 1,854 & 1,854 \\
+$v_{co}$ (mph) & 47.6 & 49.0 & 49.0 & 51.2 & 51.2 & 48.8 & 48.8 \\
+$t_0$--$t_3$ (mean) & 14:15--19:00 & 13:52--19:04 & 13:52--19:04 & 16:01--18:21 & 16:01--18:21 & 14:40--19:20 & 14:40--19:20 \\
+$P$ (h) & 4.75 & 5.20 & 5.20 & 2.33 & 2.33 & 4.66 & 4.66 \\
+Observed speed 16--18 (mph) & 13.8 & 13.8 & 13.8 & 45.3 & 45.3 & 40.7 & 40.7 \\
+$V$ 16--17 / 17--18 (veh/lane) & 970 / 855 & 969 / 892 & 873 / 753 & 1,698 / 1,670 & 1,609 / 1,641 & 1,606 / 1,597 & 1,577 / 1,575 \\
+$V$(16--18), observed / recovered & 1,826 & 1,861 & 1,626 & 3,368 & 3,249 & 3,203 & 3,152 \\
+\rowcolor{rt} \textbf{$V$(16--18) / (2 Cap)} & \textbf{0.58} & \textbf{0.59} & \textbf{0.55} & \textbf{0.81} & \textbf{0.79} & \textbf{0.86} & \textbf{0.85} \\
+$D$ (veh/lane) & 5,073 & 5,727 & 5,464 & 3,748 & 3,796 & 7,459 & 7,375 \\
+\rowcolor{rt} \textbf{$D$ / Cap (h)} & \textbf{3.22} & \textbf{3.61} & \textbf{3.67} & \textbf{1.81} & \textbf{1.84} & \textbf{4.02} & \textbf{3.98} \\
+\rowcolor{rt} \textbf{$D$ / (2 Cap)} & \textbf{1.61} & \textbf{1.80} & \textbf{1.84} & \textbf{0.91} & \textbf{0.92} & \textbf{2.01} & \textbf{1.99} \\
+F band of median $P$ & F5 & F6 & F6 & F2 & F2 & F5 & F5 \\
+Days with $V$(16--18) $\le D$ & yes & 100\% & 100\% & 45\% & 47\% & 98\% & 98\% \\
+Days used & 44 & 203 & 203 & 87 & 87 & 148 & 148 \\
+\midrule
+\rowcolor{hl} \textbf{$V \le$ model $V \le D$ (means)} & V$\le$D: \textbf{yes} (no model V) & V$\le$D: \textbf{yes} (no model V) & V$\le$D: \textbf{yes} (no model V) & V$\le$D: \textbf{yes} (no model V) & V$\le$D: \textbf{yes} (no model V) & V$\le$D: \textbf{yes} (no model V) & V$\le$D: \textbf{yes} (no model V) \\
+\bottomrule
+\end{tabular}}\end{center}\vspace{-2pt}
+\begin{itemize}
+\item No model volume at these sites, so only the right part is checked: $V$(16--18) $\le D$ holds at the means in all 7 columns.
+  $V$(16--18)/(2 Cap) stays at 0.55--0.86; $D$/(2 Cap) is 0.91--2.01.
+\item By day it holds on 100\% of the I-10 days and 98\% of the I-405 S days,
+  but only on 45\% of the I-405 N days: median $P$ 1.75 h (F2), so $D$ covers less than 2 hours.
+\item Test B (flow from speed) vs Test A (counts): $V$(16--18) -13\% / -4\% / -2\%,
+  $D$ -5\% / +1\% / -1\% (I-10 / I-405 N / I-405 S): the S3 step does not change the inequality.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{I-10 WB det 78 (reference) vs one I-55 SB TMC (107N04341, Pulaski Rd)}
+\vspace{-6pt}
+\begin{columns}[T]
+\begin{column}{0.52\textwidth}
+\begin{center}\adjustbox{max width=\linewidth, max height=0.86\textheight}{%
+\begin{tabular}{lcc}
+\toprule
+ & \makecell{I-10 WB det 78\\reference\\avg.\ Tuesday} & \makecell{I-55 SB 107N04341\\Pulaski Rd\\S3 (B)} \\
+\midrule
+Lanes & 4 & 3 \\
+Cap used for $V$, $D$ (veh/h/lane) & 1,574 & 1,560 \\
+MPO C @emcap, nominal max (veq/h/lane) & -- & 2,000 \\
+MPO C capacity in VDF = 0.75 @emcap (veq/h/lane) & -- & 1,500 \\
+$v_{co}$ (mph) & 47.6 & 41.4 \\
+$t_0$--$t_3$ (mean) & 14:15--19:00 & 13:24--18:57 \\
+$P$ (h) & 4.75 & 5.56 \\
+Observed speed 16--18 (mph) & 13.8 & 24.8 \\
+Model (MPO C) speed 16--18 (mph) & -- & 40.9 \\
+Model speed error & -- & +65\% \\
+$V$ 16--17 / 17--18 (veh/lane) & 970 / 855 & 1,374 / 1,404 \\
+$V$(16--18), observed / recovered & 1,826 & 2,778 \\
+\rowcolor{rt} \textbf{$V$(16--18) / (2 Cap)} & \textbf{0.58} & \textbf{0.89} \\
+$D$ (veh/lane) & 5,073 & 7,950 \\
+\rowcolor{rt} \textbf{$D$ / Cap (h)} & \textbf{3.22} & \textbf{5.10} \\
+\rowcolor{rt} \textbf{$D$ / (2 Cap)} & \textbf{1.61} & \textbf{2.55} \\
+Model $V$ 16--18 (veq/lane) & -- & 3,440 \\
+\rowcolor{rt} \textbf{Model $V/C$ = $V$ / (2 $\times$ 0.75 @emcap)} & \textbf{--} & \textbf{1.15} \\
+F band of median $P$ & F5 & F6 \\
+Days with $V$(16--18) $\le D$ & yes & 99\% \\
+Days used & 44 & 68 \\
+\midrule
+\rowcolor{hl} \textbf{$V \le$ model $V \le D$ (means)} & V$\le$D: \textbf{yes} (no model V) & \textcolor{ok}{\textbf{holds}}: yes / yes \\
+\bottomrule
+\end{tabular}}\end{center}\vspace{-2pt}
+\end{column}
+\begin{column}{0.46\textwidth}
+
+\begin{itemize}
+\item Same pattern on both links: a long episode (F5--F6) gives $D$ far above the 2-hour volume (det 78: 1,826 vs 5,073; 107N04341: 2,778 vs 7,950 veh/lane).
+\item On 107N04341 MPO C's 2-hour volume lies between them: 2,778 $\le$ 3,440 $\le$ 7,950 veh/lane, so the inequality \textbf{holds}
+  (days: left 100\%, right 99\%).
+\item MPO C's $V/C$ is 1.15, but VDF 2 gives 40.9 mph against 24.8 mph observed (+65\%): the volume is plausible, the speed is too high.
+\end{itemize}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{I-10 WB det 78 (reference) vs the 6 qualifying I-55 SB TMCs}
+\vspace{-6pt}
+\begin{center}\adjustbox{max width=\textwidth, max height=0.50\textheight}{%
+\begin{tabular}{lccccccc}
+\toprule
+ & \makecell{I-10 WB det 78\\reference\\avg.\ Tuesday} & \makecell{I-55 SB 107N04347\\State St\\S3 (B)} & \makecell{I-55 SB 107N04345\\I-94 / Ryan Expy\\S3 (B)} & \makecell{I-55 SB 107N04344\\Damen Ave\\S3 (B)} & \makecell{I-55 SB 107N04341\\Pulaski Rd\\S3 (B)} & \makecell{I-55 SB 107N04340\\IL-50 / Cicero Ave\\S3 (B)} & \makecell{I-55 SB 107-04339\\Central Ave\\S3 (B)} \\
+\midrule
+Lanes & 4 & 4 & 2 & 3 & 3 & 3 & 3 \\
+Cap used for $V$, $D$ (veh/h/lane) & 1,574 & 1,560 & 1,550 & 1,560 & 1,560 & 1,560 & 1,560 \\
+MPO C @emcap, nominal max (veq/h/lane) & -- & 2,000 & 1,987 & 2,000 & 2,000 & 2,000 & 2,000 \\
+MPO C capacity in VDF = 0.75 @emcap (veq/h/lane) & -- & 1,500 & 1,490 & 1,500 & 1,500 & 1,500 & 1,500 \\
+$v_{co}$ (mph) & 47.6 & 36.6 & 37.2 & 42.0 & 41.4 & 41.4 & 42.0 \\
+$t_0$--$t_3$ (mean) & 14:15--19:00 & 14:49--16:56 & 14:57--18:09 & 13:19--18:59 & 13:24--18:57 & 14:33--16:58 & 14:31--17:17 \\
+$P$ (h) & 4.75 & 2.11 & 3.21 & 5.67 & 5.56 & 2.42 & 2.76 \\
+Observed speed 16--18 (mph) & 13.8 & 37.1 & 18.1 & 9.6 & 24.8 & 37.9 & 39.3 \\
+Model (MPO C) speed 16--18 (mph) & -- & 55.0 & 48.8 & 53.8 & 40.9 & 40.3 & 29.0 \\
+Model speed error & -- & +48\% & +170\% & +459\% & +65\% & +6\% & -26\% \\
+$V$ 16--17 / 17--18 (veh/lane) & 970 / 855 & 1,479 / 1,467 & 1,168 / 1,169 & 913 / 951 & 1,374 / 1,404 & 1,505 / 1,536 & 1,443 / 1,429 \\
+$V$(16--18), observed / recovered & 1,826 & 2,946 & 2,337 & 1,863 & 2,778 & 3,042 & 2,872 \\
+\rowcolor{rt} \textbf{$V$(16--18) / (2 Cap)} & \textbf{0.58} & \textbf{0.94} & \textbf{0.75} & \textbf{0.60} & \textbf{0.89} & \textbf{0.97} & \textbf{0.92} \\
+$D$ (veh/lane) & 5,073 & 3,166 & 3,991 & 6,112 & 7,950 & 3,596 & 4,005 \\
+\rowcolor{rt} \textbf{$D$ / Cap (h)} & \textbf{3.22} & \textbf{2.03} & \textbf{2.58} & \textbf{3.92} & \textbf{5.10} & \textbf{2.31} & \textbf{2.57} \\
+\rowcolor{rt} \textbf{$D$ / (2 Cap)} & \textbf{1.61} & \textbf{1.01} & \textbf{1.29} & \textbf{1.96} & \textbf{2.55} & \textbf{1.15} & \textbf{1.28} \\
+Model $V$ 16--18 (veq/lane) & -- & 2,445 & 2,867 & 2,590 & 3,440 & 3,442 & 3,854 \\
+\rowcolor{rt} \textbf{Model $V/C$ = $V$ / (2 $\times$ 0.75 @emcap)} & \textbf{--} & \textbf{0.82} & \textbf{0.96} & \textbf{0.86} & \textbf{1.15} & \textbf{1.15} & \textbf{1.28} \\
+F band of median $P$ & F5 & F2 & F3 & F6 & F6 & F2 & F3 \\
+Days with $V$(16--18) $\le D$ & yes & 41\% & 78\% & 100\% & 99\% & 49\% & 74\% \\
+Days used & 44 & 114 & 139 & 104 & 68 & 121 & 123 \\
+\midrule
+\rowcolor{hl} \textbf{$V \le$ model $V \le D$ (means)} & V$\le$D: \textbf{yes} (no model V) & \textcolor{bad}{\textbf{fails}}: no / yes & \textcolor{ok}{\textbf{holds}}: yes / yes & \textcolor{ok}{\textbf{holds}}: yes / yes & \textcolor{ok}{\textbf{holds}}: yes / yes & \textcolor{ok}{\textbf{holds}}: yes / yes & \textcolor{ok}{\textbf{holds}}: yes / yes \\
+\bottomrule
+\end{tabular}}\end{center}\vspace{-2pt}
+\begin{itemize}
+\item At the means the inequality holds on 5 of 6 TMCs; it fails on 107N04347: MPO C's volume (2,445) is below the recovered volume (2,946 veh/lane).
+\item By day the right side ($V_{MPO C} \le D$) holds on 99--100\% of the days of the long-episode TMCs (107N04344, 107N04341, F6), but on only 45--72\% of the short-episode TMCs (median $P$ 2--3 h): there $D$ often covers less than 2 hours, as at I-405 N.
+\item MPO C's 16--18 h speed error ranges from -26\% to +459\%: MPO C is far too fast on the eastern TMCs (V/C 0.82--0.96, VDF 2 hardly slows), closest on 107N04340 (+6\%).
+\end{itemize}
+{\tiny I-55 SB: probe 2023, clear fit days, S3 flow, per day then mean. Model: MPO C period 7 (16--18 h), veq; $V/C$ with ul2 = 0.75 @emcap lanes 2 h.}
+\end{frame}
+\end{document}

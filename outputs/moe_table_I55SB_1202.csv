@@ -1,0 +1,106 @@
+﻿unit,MOE,observed (probe speed + CBI),CBI-QVDF model,MPO C model,note
+I-55 SB corridor (TMC-day pool parameters),days (clear fit days),123,123,123,same days in all columns
+I-55 SB corridor (TMC-day pool parameters),D (veh/lane),"6,886",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+I-55 SB corridor (TMC-day pool parameters),D/C (h),4.43,input (observed D/C),V/C only: 1.08,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+I-55 SB corridor (TMC-day pool parameters),congestion duration P (h),5.50,5.55,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+I-55 SB corridor (TMC-day pool parameters),average speed 14-20 h (mph),21.6,20.2,37.6,"travel-time mean, 6 / sum(1/v_h)"
+I-55 SB corridor (TMC-day pool parameters),"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+I-55 SB corridor (TMC-day pool parameters),% error of D against observed,-,n/a (D is the input),n/a,
+I-55 SB corridor (TMC-day pool parameters),% error of P against observed,-,2.9% (bias +1.1%),n/a,MAE / observed mean (bias)
+I-55 SB corridor (TMC-day pool parameters),% error of average speed against observed,-,13.6% (bias -6.2%),74.5% (bias +74.5%),MAE / observed mean (bias)
+I-55 SB corridor (TMC-day pool parameters),RMSE of time-dependent speed against observed (mph),-,6.79,17.91,738 day-hours
+I-55 SB corridor (TMC-day pool parameters),average speed 16-18 h (mph),16.7,13.5,39.0,travel-time mean of hours 16 and 17; MPO C period 7
+I-55 SB corridor (TMC-day pool parameters),% error of average speed 16-18 h against observed,-,21.5% (bias -19.1%),132.8% (bias +132.8%),MAE / observed mean (bias)
+I-55 SB corridor (TMC-day pool parameters),RMSE of hourly speed 16-18 h against observed (mph),-,4.93,22.44,246 day-hours
+I-55 SB corridor (TMC-day pool parameters),volume 16-18 h (veq/lane),"2,425",n/a (QVDF uses the observed D),"3,231","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+I-55 SB corridor (TMC-day pool parameters),% error of volume 16-18 h against observed,-,n/a,33.2% (bias +33.2%),MAE / observed mean (bias)
+TMC 107N04347,days (clear fit days),114,114,114,same days in all columns
+TMC 107N04347,D (veh/lane),"3,166",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+TMC 107N04347,D/C (h),2.03,input (observed D/C),V/C only: 0.82,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+TMC 107N04347,congestion duration P (h),2.11,2.11,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+TMC 107N04347,average speed 14-20 h (mph),39.2,40.2,55.0,"travel-time mean, 6 / sum(1/v_h)"
+TMC 107N04347,"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+TMC 107N04347,% error of D against observed,-,n/a (D is the input),n/a,
+TMC 107N04347,% error of P against observed,-,2.8% (bias -0.0%),n/a,MAE / observed mean (bias)
+TMC 107N04347,% error of average speed against observed,-,8.0% (bias +2.4%),40.4% (bias +40.4%),MAE / observed mean (bias)
+TMC 107N04347,RMSE of time-dependent speed against observed (mph),-,8.86,17.11,684 day-hours
+TMC 107N04347,average speed 16-18 h (mph),37.1,37.7,55.0,travel-time mean of hours 16 and 17; MPO C period 7
+TMC 107N04347,% error of average speed 16-18 h against observed,-,15.8% (bias +1.6%),48.1% (bias +48.1%),MAE / observed mean (bias)
+TMC 107N04347,RMSE of hourly speed 16-18 h against observed (mph),-,8.59,19.86,228 day-hours
+TMC 107N04347,volume 16-18 h (veq/lane),"2,946",n/a (QVDF uses the observed D),"2,445","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+TMC 107N04347,% error of volume 16-18 h against observed,-,n/a,17.0% (bias -17.0%),MAE / observed mean (bias)
+TMC 107N04345,days (clear fit days),139,139,139,same days in all columns
+TMC 107N04345,D (veh/lane),"3,991",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+TMC 107N04345,D/C (h),2.58,input (observed D/C),V/C only: 0.96,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+TMC 107N04345,congestion duration P (h),3.21,3.21,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+TMC 107N04345,average speed 14-20 h (mph),26.6,25.7,48.8,"travel-time mean, 6 / sum(1/v_h)"
+TMC 107N04345,"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+TMC 107N04345,% error of D against observed,-,n/a (D is the input),n/a,
+TMC 107N04345,% error of P against observed,-,10.2% (bias +0.0%),n/a,MAE / observed mean (bias)
+TMC 107N04345,% error of average speed against observed,-,26.9% (bias -3.3%),84.6% (bias +83.8%),MAE / observed mean (bias)
+TMC 107N04345,RMSE of time-dependent speed against observed (mph),-,11.85,23.34,834 day-hours
+TMC 107N04345,average speed 16-18 h (mph),18.1,17.2,48.8,travel-time mean of hours 16 and 17; MPO C period 7
+TMC 107N04345,% error of average speed 16-18 h against observed,-,37.3% (bias -4.6%),170.9% (bias +170.4%),MAE / observed mean (bias)
+TMC 107N04345,RMSE of hourly speed 16-18 h against observed (mph),-,11.47,32.52,278 day-hours
+TMC 107N04345,volume 16-18 h (veq/lane),"2,337",n/a (QVDF uses the observed D),"2,867","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+TMC 107N04345,% error of volume 16-18 h against observed,-,n/a,24.5% (bias +22.7%),MAE / observed mean (bias)
+TMC 107N04344,days (clear fit days),104,104,104,same days in all columns
+TMC 107N04344,D (veh/lane),"6,112",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+TMC 107N04344,D/C (h),3.92,input (observed D/C),V/C only: 0.86,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+TMC 107N04344,congestion duration P (h),5.67,5.68,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+TMC 107N04344,average speed 14-20 h (mph),13.1,15.8,53.7,"travel-time mean, 6 / sum(1/v_h)"
+TMC 107N04344,"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+TMC 107N04344,% error of D against observed,-,n/a (D is the input),n/a,
+TMC 107N04344,% error of P against observed,-,6.3% (bias +0.1%),n/a,MAE / observed mean (bias)
+TMC 107N04344,% error of average speed against observed,-,28.6% (bias +20.8%),309.6% (bias +309.6%),MAE / observed mean (bias)
+TMC 107N04344,RMSE of time-dependent speed against observed (mph),-,9.77,38.04,624 day-hours
+TMC 107N04344,average speed 16-18 h (mph),9.6,10.0,53.8,travel-time mean of hours 16 and 17; MPO C period 7
+TMC 107N04344,% error of average speed 16-18 h against observed,-,20.2% (bias +3.4%),458.9% (bias +458.9%),MAE / observed mean (bias)
+TMC 107N04344,RMSE of hourly speed 16-18 h against observed (mph),-,3.93,44.22,208 day-hours
+TMC 107N04344,volume 16-18 h (veq/lane),"1,863",n/a (QVDF uses the observed D),"2,590","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+TMC 107N04344,% error of volume 16-18 h against observed,-,n/a,39.2% (bias +39.0%),MAE / observed mean (bias)
+TMC 107N04341,days (clear fit days),68,68,68,same days in all columns
+TMC 107N04341,D (veh/lane),"7,950",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+TMC 107N04341,D/C (h),5.10,input (observed D/C),V/C only: 1.15,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+TMC 107N04341,congestion duration P (h),5.56,5.56,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+TMC 107N04341,average speed 14-20 h (mph),28.5,30.2,38.5,"travel-time mean, 6 / sum(1/v_h)"
+TMC 107N04341,"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+TMC 107N04341,% error of D against observed,-,n/a (D is the input),n/a,
+TMC 107N04341,% error of P against observed,-,2.2% (bias -0.0%),n/a,MAE / observed mean (bias)
+TMC 107N04341,% error of average speed against observed,-,10.1% (bias +5.8%),36.0% (bias +35.0%),MAE / observed mean (bias)
+TMC 107N04341,RMSE of time-dependent speed against observed (mph),-,7.44,13.42,408 day-hours
+TMC 107N04341,average speed 16-18 h (mph),24.8,23.0,40.9,travel-time mean of hours 16 and 17; MPO C period 7
+TMC 107N04341,% error of average speed 16-18 h against observed,-,14.2% (bias -7.0%),66.5% (bias +65.1%),MAE / observed mean (bias)
+TMC 107N04341,RMSE of hourly speed 16-18 h against observed (mph),-,5.45,16.74,136 day-hours
+TMC 107N04341,volume 16-18 h (veq/lane),"2,778",n/a (QVDF uses the observed D),"3,440","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+TMC 107N04341,% error of volume 16-18 h against observed,-,n/a,23.8% (bias +23.8%),MAE / observed mean (bias)
+TMC 107N04340,days (clear fit days),121,121,121,same days in all columns
+TMC 107N04340,D (veh/lane),"3,596",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+TMC 107N04340,D/C (h),2.31,input (observed D/C),V/C only: 1.15,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+TMC 107N04340,congestion duration P (h),2.42,2.42,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+TMC 107N04340,average speed 14-20 h (mph),39.4,42.6,39.4,"travel-time mean, 6 / sum(1/v_h)"
+TMC 107N04340,"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+TMC 107N04340,% error of D against observed,-,n/a (D is the input),n/a,
+TMC 107N04340,% error of P against observed,-,3.1% (bias -0.0%),n/a,MAE / observed mean (bias)
+TMC 107N04340,% error of average speed against observed,-,11.4% (bias +8.2%),10.3% (bias -0.1%),MAE / observed mean (bias)
+TMC 107N04340,RMSE of time-dependent speed against observed (mph),-,10.18,9.28,726 day-hours
+TMC 107N04340,average speed 16-18 h (mph),37.9,40.9,40.3,travel-time mean of hours 16 and 17; MPO C period 7
+TMC 107N04340,% error of average speed 16-18 h against observed,-,13.0% (bias +7.7%),14.0% (bias +6.2%),MAE / observed mean (bias)
+TMC 107N04340,RMSE of hourly speed 16-18 h against observed (mph),-,7.75,7.84,242 day-hours
+TMC 107N04340,volume 16-18 h (veq/lane),"3,042",n/a (QVDF uses the observed D),"3,442","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+TMC 107N04340,% error of volume 16-18 h against observed,-,n/a,13.2% (bias +13.2%),MAE / observed mean (bias)
+TMC 107-04339,days (clear fit days),123,123,123,same days in all columns
+TMC 107-04339,D (veh/lane),"4,005",input (observed D),n/a,"D = G(t3) - G(t0), per lane, mean over days"
+TMC 107-04339,D/C (h),2.57,input (observed D/C),V/C only: 1.28,"C = 0.78 @emcap per hour; MPO C V/C = V (veq) / (2 h x 0.75 @emcap), period 7"
+TMC 107-04339,congestion duration P (h),2.76,2.77,n/a,"QVDF: P = max(f_d (D/C)^n, D/C)"
+TMC 107-04339,average speed 14-20 h (mph),40.0,41.2,28.2,"travel-time mean, 6 / sum(1/v_h)"
+TMC 107-04339,"time-dependent speed, hour by hour 14-20 h (mph)",hourly profile,hourly profile,one constant per 2-h period,"MPO C periods 6, 7, 8 = 14-16, 16-18, 18-20 h"
+TMC 107-04339,% error of D against observed,-,n/a (D is the input),n/a,
+TMC 107-04339,% error of P against observed,-,3.4% (bias +0.1%),n/a,MAE / observed mean (bias)
+TMC 107-04339,% error of average speed against observed,-,9.2% (bias +2.9%),30.2% (bias -29.6%),MAE / observed mean (bias)
+TMC 107-04339,RMSE of time-dependent speed against observed (mph),-,10.29,22.20,738 day-hours
+TMC 107-04339,average speed 16-18 h (mph),39.3,39.7,29.0,travel-time mean of hours 16 and 17; MPO C period 7
+TMC 107-04339,% error of average speed 16-18 h against observed,-,20.1% (bias +1.0%),30.6% (bias -26.3%),MAE / observed mean (bias)
+TMC 107-04339,RMSE of hourly speed 16-18 h against observed (mph),-,11.27,17.91,246 day-hours
+TMC 107-04339,volume 16-18 h (veq/lane),"2,872",n/a (QVDF uses the observed D),"3,854","observed: S3 flow from probe speed (V_speed); MPO C: period 7 volume in veq, per lane"
+TMC 107-04339,% error of volume 16-18 h against observed,-,n/a,34.2% (bias +34.2%),MAE / observed mean (bias)

@@ -1,0 +1,25 @@
+# local only: real source paths and place-name rules
+_private/
+# data (not published) and intermediate files
+inputs/
+work_1202/
+docs/
+reference_2009_S3_capacity/
+_to_delete/
+*.zip
+# per-day and per-hour results derived from probe speeds (local only; rebuilt by run_all_1202.sh)
+outputs/**/hourly_speed_flow_*.csv
+outputs/**/td_speed_by_hour_*.csv
+outputs/**/td_speed_by_day_*.csv
+outputs/**/td_speed_qvdf_by_day_*.csv
+outputs/**/td_speed_qvdf_mpoc_by_hour_*.csv
+outputs/**/fit_days_errors_*.csv
+outputs/**/qvdf_speed_curve_1min_*.csv
+# LaTeX and Python by-products
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+__pycache__/
